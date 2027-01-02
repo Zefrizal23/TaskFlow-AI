@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow AI</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>TaskFlow AI</h1>
+
+    <section class="card">
+      <h2>1. AI Task Generator</h2>
+      <form id="brief-form">
+        <input id="project-name" type="text" placeholder="Nama proyek (mis. Website Portofolio)" required />
+        <input id="deadline" type="date" required />
+        <textarea id="brief" rows="4" placeholder="Tulis brief pekerjaan..." required></textarea>
+        <button type="submit">Generate Draft Rencana</button>
+      </form>
+    </section>
+
+    <section id="approval-section" class="card hidden">
+      <h2>2. Human Approval</h2>
+      <div id="draft-list"></div>
+      <div class="actions">
+        <button id="approve-btn" type="button">Approve & Simpan ke Supabase</button>
+        <button id="reject-btn" type="button">Reject</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. Task Dashboard</h2>
+      <button id="refresh-btn" type="button">Refresh Tasks</button>
+      <ul id="task-dashboard"></ul>
+    </section>
+  </main>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
